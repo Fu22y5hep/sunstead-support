@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en-ZA"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Set up Sunstead Solar, connect a compatible Wi-Fi logger, understand your grid costs and get help.">
+<title>Support · Sunstead Solar</title>
+<link rel="icon" href="sunstead.png"><link rel="stylesheet" href="style.css">
+</head><body>
+<header><a class="brand" href="index.html"><img src="sunstead.png" width="40" height="40" alt="">Sunstead</a>
+<nav aria-label="Main"><a href="index.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav></header>
+<main>
+<section class="hero"><div>
+<p class="eyebrow">Sunstead Solar &nbsp; / &nbsp; Support</p>
+<h1>How can<br>we help?</h1>
+<a class="action" href="mailto:ross@semantis.ai?subject=Sunstead%20Solar%20support">Email support <span aria-hidden="true">↗</span></a>
+</div></section>
+<div class="columns"><aside>
+<p class="eyebrow">Get started</p><h2>Your first reading</h2>
+<p>Sunstead shows solar, grid and home energy on iPhone and iPad. It reads compatible equipment and leaves inverter settings unchanged.</p>
+</aside>
+<section class="steps" aria-label="Setup">
+<article><h3>Explore the example home</h3><p>Open the app to see sample readings. No account or hardware is required. Demo entries stay separate from real readings.</p></article>
+<article><h3>Choose a connection</h3><p>Tap <strong>Connect your inverter</strong> on Home or <strong>Connections</strong> in Settings. Choose Wi-Fi logger, Sunstead Hub or Manual readings. You can enter daily totals from any system that shows solar, grid imports and household use in kWh.</p></article>
+<article><h3>Enter your rate</h3><p>Under <strong>Settings → Electricity tariffs</strong>, use the VAT-inclusive charges on your bill. If a homeowners’ association bills you, use your own portion. Check dates, fixed charges and any export credits.</p></article>
+</section></div>
+<section class="columns" id="answers">
+<aside><p class="eyebrow">Common questions</p><h2>Using Sunstead</h2></aside>
+<div class="questions">
+<details open><summary>Which inverter and logger work over Wi-Fi?</summary>
+<p>Local readings support the Deye SUN-8K-SG01LP1-EU single-phase hybrid with a compatible SOLARMAN V5 logger that allows local reads. Firmware and installer settings vary. Confirm compatibility with your installer before connecting.</p></details>
+<details><summary>Where can I find the logger address?</summary>
+<p>Join the same home Wi-Fi as the logger. Look in your router’s connected devices for the logger’s private IPv4 address. If the logger has a status page, use the IP under Wireless STA mode. The setup hotspot, router gateway and phone each have different addresses.</p>
+<p>Enter the logger’s numeric serial from its label. The usual TCP port is 8899 and the default Modbus ID is 1. Allow Local Network access when prompted. Keep the logger on a trusted home network. Never expose its port to the internet.</p></details>
+<details><summary>Why is Home showing Offline?</summary><p>Check the time of the last reading, then check the logger’s current address and your phone’s Wi-Fi. In iOS Settings, check Privacy &amp; Security → Local Network → Sunstead. A guest network can prevent devices from communicating. Return to Home and pull down to refresh. You can use manual readings if the logger blocks local access.</p></details>
+<details><summary>Can I check readings away from home?</summary><p>Yes, if you already run a compatible private Sunstead Hub. Choose Sunstead Hub, enter its HTTPS address, site ID and pairing token, then save. This is an advanced option for self-hosted installations. Sunstead does not provide a hosted account or accept a vendor cloud password.</p>
+<p>A compatible hub serves read-only snapshots at <code>GET /v1/snapshot</code> with a <code>since</code> timestamp and a bearer token. Use a trusted endpoint with a valid TLS certificate. Each hub and logger has a separate archive. Return to the same connection to see its history.</p></details>
+<details><summary>Why are some days incomplete?</summary><p>Sunstead checks the logger while open. A daily counter includes energy since midnight, but a midday reading misses the rest of that day. Use <strong>Settings → Complete a past day</strong> for a missing or partial day. Enter verified daily totals. An always-on hub can provide fuller history.</p></details>
+<details><summary>Can the app tell which appliance ran?</summary><p>The inverter reports total consumption. In Usage, choose a day and add a measured load or estimate one from power and duration. Label steady power changes to help recognise similar patterns. A submeter or smart plug can confirm an individual load. Unassigned use stays visible.</p></details>
+<details><summary>Why does the cost differ from my bill?</summary><p>Sunstead estimates grid cost from recorded days and your rates. Missing readings, meter coverage, shared charges, losses and time-of-use pricing can change the result. Under <strong>Settings → Electricity statements</strong>, compare a bill with the same dates. A derived flat rate excludes fees.</p></details>
+<details><summary>How does the planner work?</summary><p>After seven complete days it estimates demand on your device. Add planned interruptions with the plus button. The schedule depends on notices you enter. A live grid indicator, where available, reports voltage at the inverter.</p><p>For an optional sunlight forecast, choose a nearby town and your array rating. Sunstead converts <a href="https://open-meteo.com/">Open-Meteo</a> hourly radiation data (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) into an approximate solar yield using a 78% performance factor. Shade, panel direction and inverter limits affect actual generation.</p></details>
+<details><summary>How do I keep or delete my records?</summary><p>Use <strong>Settings → Export history</strong> to share a CSV from the active archive. Save a copy before changing devices. To clear all local archives and app credentials, choose <strong>Settings → Erase all data</strong> and confirm. See the <a href="privacy.html">privacy policy</a> for details.</p></details>
+</div></section>
+<section class="contact"><div><p class="eyebrow">Still need help?</p><h2>Contact Ross</h2></div><div><a href="mailto:ross@semantis.ai?subject=Sunstead%20Solar%20support">ross@semantis.ai ↗</a>
+<p>Include your iOS version, inverter model and the error message. Leave out passwords, serial numbers, pairing tokens, account details and unredacted bills.</p></div></section>
+<p class="small">Sunstead is an independent app for South Africa. Eskom, Deye and SOLARMAN are identified for context and compatibility. They do not sponsor or endorse Sunstead.</p>
+</main>
+<footer><span>© 2026 Ross Stephen Shepstone</span><a href="index.html">Support</a><a href="privacy.html">Privacy policy</a><a href="mailto:ross@semantis.ai">ross@semantis.ai</a></footer>
+</body></html>
